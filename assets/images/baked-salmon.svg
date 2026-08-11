@@ -1,0 +1,12 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Placeholder food image">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9e0c8"/>
+      <stop offset="100%" stop-color="#d97a4e"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#g)"/>
+  <circle cx="300" cy="360" r="150" fill="rgba(255,255,255,0.28)"/>
+  <text x="300" y="385" font-size="72" text-anchor="middle" dominant-baseline="middle">🐟</text>
+  <text x="300" y="700" font-size="26" font-family="Georgia, serif" fill="rgba(255,255,255,0.95)" text-anchor="middle" font-weight="bold">Simply Tasty</text>
+</svg>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.simplytasty.example/</loc><priority>1.0</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes.html</loc><priority>0.9</priority></url>
+  <url><loc>https://www.simplytasty.example/about.html</loc><priority>0.6</priority></url>
+  <url><loc>https://www.simplytasty.example/contact.html</loc><priority>0.5</priority></url>
+  <url><loc>https://www.simplytasty.example/categories/breakfast.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.simplytasty.example/categories/lunch.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.simplytasty.example/categories/dinner.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.simplytasty.example/categories/desserts.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.simplytasty.example/categories/appetizers.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.simplytasty.example/categories/drinks.html</loc><priority>0.8</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/fluffy-buttermilk-pancakes.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/veggie-breakfast-burritos.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/grilled-chicken-caesar-salad.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/tomato-basil-soup-grilled-cheese.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/lemon-herb-baked-salmon.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/one-pot-chicken-stir-fry.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/classic-chocolate-chip-cookies.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/no-bake-strawberry-cheesecake.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/garlic-parmesan-chicken-wings.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/caprese-skewers.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/fresh-strawberry-lemonade.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/mango-iced-green-tea.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/banana-oat-pancakes.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/berry-yogurt-parfait.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/quinoa-veggie-bowl.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/turkey-avocado-wrap.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/creamy-tuscan-chicken.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/vegetable-fried-rice.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/classic-banana-bread.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/lemon-bars.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/spinach-artichoke-dip.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/loaded-nachos.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/watermelon-mint-cooler.html</loc><priority>0.7</priority></url>
+  <url><loc>https://www.simplytasty.example/recipes/iced-matcha-latte.html</loc><priority>0.7</priority></url>
+</urlset>

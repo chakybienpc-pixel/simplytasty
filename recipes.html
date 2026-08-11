@@ -1,0 +1,491 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Recipes | Simply Tasty</title>
+  <meta name="description" content="Browse all Simply Tasty recipes — easy breakfasts, lunches, dinners, desserts, appetizers and drinks. Simple recipes made for real life.">
+  <link rel="canonical" href="https://www.simplytasty.example/recipes.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Simply Tasty">
+  <meta property="og:title" content="All Recipes | Simply Tasty">
+  <meta property="og:description" content="Browse all Simply Tasty recipes — easy breakfasts, lunches, dinners, desserts, appetizers and drinks.">
+  <meta property="og:url" content="https://www.simplytasty.example/recipes.html">
+  <meta property="og:image" content="https://www.simplytasty.example/assets/images/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="All Recipes | Simply Tasty">
+  <meta name="twitter:description" content="Easy, delicious recipes for every occasion.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23c85d36'/%3E%3Ctext x='32' y='42' font-size='30' text-anchor='middle'%3E%E2%9C%96%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,700;0,6..12,800;1,6..12,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Simply Tasty home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 3v7a2 2 0 0 0 2 2h0a2 2 0 0 0 2-2V3"/><path d="M8 3v7a2 2 0 0 1-4 0V3"/><path d="M12 3v18"/><path d="M17 3a5 5 0 0 0 0 9h2v9"/>
+          </svg>
+        </span>
+        Simply Tasty
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="recipes.html" aria-current="page">Recipes</a></li>
+          <li><a href="recipes.html#categories">Categories</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="category-hero">
+      <div class="container">
+        <span class="eyebrow">The full collection</span>
+        <h1>All Recipes</h1>
+        <p>Every Simply Tasty recipe in one place. Filter by category to find exactly what you are craving.</p>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="filters" role="group" aria-label="Filter recipes by category">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="Breakfast">Breakfast</button>
+          <button class="filter-btn" data-filter="Lunch">Lunch</button>
+          <button class="filter-btn" data-filter="Dinner">Dinner</button>
+          <button class="filter-btn" data-filter="Desserts">Desserts</button>
+          <button class="filter-btn" data-filter="Appetizers">Appetizers</button>
+          <button class="filter-btn" data-filter="Drinks">Drinks</button>
+        </div>
+
+        <div class="recipe-grid">
+          <article class="recipe-card" data-category="Breakfast">
+            <a class="thumb" href="recipes/fluffy-buttermilk-pancakes.html">
+              <img src="assets/images/pancakes.jpg" alt="Tall stack of fluffy buttermilk pancakes drizzled with maple syrup" width="450" height="600">
+              <span class="thumb-tag">Breakfast</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/fluffy-buttermilk-pancakes.html">Fluffy Buttermilk Pancakes</a></h3>
+              <p>Soft, cloud-like pancakes with golden edges. The perfect weekend breakfast.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>25 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/fluffy-buttermilk-pancakes.html">View Recipe</a>
+            </div>
+          </article>          <article class="recipe-card" data-category="Breakfast">
+            <a class="thumb" href="recipes/veggie-breakfast-burritos.html">
+              <img src="assets/images/breakfast-burritos.jpg" alt="Veggie breakfast burritos wrapped in golden tortillas" width="450" height="600">
+              <span class="thumb-tag">Breakfast</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/veggie-breakfast-burritos.html">Veggie Breakfast Burritos</a></h3>
+              <p>Scrambled eggs, peppers and cheese wrapped in warm tortillas.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>25 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/veggie-breakfast-burritos.html">View Recipe</a>
+            </div>
+          </article>          <article class="recipe-card" data-category="Breakfast">
+            <a class="thumb" href="recipes/banana-oat-pancakes.html">
+              <img src="assets/images/banana-oat-pancakes.jpg" alt="Fluffy banana oat pancakes stacked with banana slices and syrup" width="450" height="600">
+              <span class="thumb-tag">Breakfast</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/banana-oat-pancakes.html">Banana Oat Pancakes</a></h3>
+              <p>Blender pancakes with ripe bananas and oats — naturally sweet and fluffy.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>25 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/banana-oat-pancakes.html">View Recipe</a>
+            </div>
+          </article>          <article class="recipe-card" data-category="Breakfast">
+            <a class="thumb" href="recipes/berry-yogurt-parfait.html">
+              <img src="assets/images/berry-yogurt-parfait.jpg" alt="Greek yogurt parfait layered with berries and crunchy granola" width="450" height="600">
+              <span class="thumb-tag">Breakfast</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/berry-yogurt-parfait.html">Greek Yogurt Berry Parfait</a></h3>
+              <p>Creamy Greek yogurt, juicy berries and crunchy granola in a glass.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>10 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/berry-yogurt-parfait.html">View Recipe</a>
+            </div>
+          </article>          <article class="recipe-card" data-category="Lunch">
+            <a class="thumb" href="recipes/grilled-chicken-caesar-salad.html">
+              <img src="assets/images/caesar-salad.jpg" alt="Grilled chicken caesar salad with parmesan shavings and croutons" width="450" height="600">
+              <span class="thumb-tag">Lunch</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/grilled-chicken-caesar-salad.html">Grilled Chicken Caesar Salad</a></h3>
+              <p>Crisp romaine, grilled chicken and parmesan in a creamy classic dressing.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>27 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/grilled-chicken-caesar-salad.html">View Recipe</a>
+            </div>
+          </article>          <article class="recipe-card" data-category="Lunch">
+            <a class="thumb" href="recipes/tomato-basil-soup-grilled-cheese.html">
+              <img src="assets/images/tomato-soup.jpg" alt="Creamy tomato basil soup served with golden grilled cheese sandwiches" width="450" height="600">
+              <span class="thumb-tag">Lunch</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/tomato-basil-soup-grilled-cheese.html">Tomato Basil Soup & Grilled Cheese</a></h3>
+              <p>Comforting tomato basil soup with melty grilled cheese for dipping.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>40 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/tomato-basil-soup-grilled-cheese.html">View Recipe</a>
+            </div>
+          </article>          <article class="recipe-card" data-category="Lunch">
+            <a class="thumb" href="recipes/quinoa-veggie-bowl.html">
+              <img src="assets/images/quinoa-veggie-bowl.jpg" alt="Colorful quinoa bowl with roasted vegetables and creamy dressing" width="450" height="600">
+              <span class="thumb-tag">Lunch</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/quinoa-veggie-bowl.html">Quinoa Veggie Bowl</a></h3>
+              <p>Fluffy quinoa, roasted veggies and a creamy lemon tahini dressing.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>30 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/quinoa-veggie-bowl.html">View Recipe</a>
+            </div>
+          </article>          <article class="recipe-card" data-category="Lunch">
+            <a class="thumb" href="recipes/turkey-avocado-wrap.html">
+              <img src="assets/images/turkey-avocado-wrap.jpg" alt="Fresh turkey avocado wrap sliced in half showing the colorful filling" width="450" height="600">
+              <span class="thumb-tag">Lunch</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/turkey-avocado-wrap.html">Turkey Avocado Wrap</a></h3>
+              <p>Juicy turkey, creamy avocado and crisp veggies in a fresh wrap.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>15 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/turkey-avocado-wrap.html">View Recipe</a>
+            </div>
+          </article>          <article class="recipe-card" data-category="Dinner">
+            <a class="thumb" href="recipes/lemon-herb-baked-salmon.html">
+              <img src="assets/images/baked-salmon.jpg" alt="Lemon herb baked salmon fillet on a serving plate" width="450" height="600">
+              <span class="thumb-tag">Dinner</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/lemon-herb-baked-salmon.html">Lemon Herb Baked Salmon</a></h3>
+              <p>Juicy salmon fillets baked with lemon, garlic and fresh herbs.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>25 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/lemon-herb-baked-salmon.html">View Recipe</a>
+            </div>
+          </article>          <article class="recipe-card" data-category="Dinner">
+            <a class="thumb" href="recipes/one-pot-chicken-stir-fry.html">
+              <img src="assets/images/chicken-stirfry.jpg" alt="One-pot chicken stir fry with vegetables over steamed rice" width="450" height="600">
+              <span class="thumb-tag">Dinner</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/one-pot-chicken-stir-fry.html">One-Pot Chicken Stir Fry</a></h3>
+              <p>A speedy, flavorful chicken and vegetable stir fry made in a single pan.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>30 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/one-pot-chicken-stir-fry.html">View Recipe</a>
+            </div>
+          </article>          <article class="recipe-card" data-category="Dinner">
+            <a class="thumb" href="recipes/creamy-tuscan-chicken.html">
+              <img src="assets/images/creamy-tuscan-chicken.jpg" alt="Creamy Tuscan chicken with spinach and sun-dried tomatoes in a rich sauce" width="450" height="600">
+              <span class="thumb-tag">Dinner</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/creamy-tuscan-chicken.html">Creamy Tuscan Chicken</a></h3>
+              <p>Golden chicken in a creamy garlic sauce with spinach and sun-dried tomatoes.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>35 min</span>
+                <span>Medium</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/creamy-tuscan-chicken.html">View Recipe</a>
+            </div>
+          </article>          <article class="recipe-card" data-category="Dinner">
+            <a class="thumb" href="recipes/vegetable-fried-rice.html">
+              <img src="assets/images/vegetable-fried-rice.jpg" alt="Vegetable fried rice with peas, carrots and green onions in a wok" width="450" height="600">
+              <span class="thumb-tag">Dinner</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/vegetable-fried-rice.html">Vegetable Fried Rice</a></h3>
+              <p>Better-than-takeout fried rice with crisp veggies, made in one pan.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>25 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/vegetable-fried-rice.html">View Recipe</a>
+            </div>
+          </article>          <article class="recipe-card" data-category="Desserts">
+            <a class="thumb" href="recipes/classic-chocolate-chip-cookies.html">
+              <img src="assets/images/chocolate-cookies.jpg" alt="Golden chocolate chip cookies stacked on a cooling rack" width="450" height="600">
+              <span class="thumb-tag">Desserts</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/classic-chocolate-chip-cookies.html">Classic Chocolate Chip Cookies</a></h3>
+              <p>Crisp edges, soft centers and melty chocolate in every bite.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>35 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/classic-chocolate-chip-cookies.html">View Recipe</a>
+            </div>
+          </article>          <article class="recipe-card" data-category="Desserts">
+            <a class="thumb" href="recipes/no-bake-strawberry-cheesecake.html">
+              <img src="assets/images/no-bake-cheesecake.jpg" alt="No-bake strawberry cheesecake slice with glossy strawberry topping" width="450" height="600">
+              <span class="thumb-tag">Desserts</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/no-bake-strawberry-cheesecake.html">No-Bake Strawberry Cheesecake</a></h3>
+              <p>Creamy cheesecake with a buttery crust and bright strawberry topping.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>30 min + chill</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/no-bake-strawberry-cheesecake.html">View Recipe</a>
+            </div>
+          </article>          <article class="recipe-card" data-category="Desserts">
+            <a class="thumb" href="recipes/classic-banana-bread.html">
+              <img src="assets/images/banana-bread.jpg" alt="Moist banana bread loaf with a slice cut out on a cooling rack" width="450" height="600">
+              <span class="thumb-tag">Desserts</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/classic-banana-bread.html">Classic Banana Bread</a></h3>
+              <p>Moist, tender and full of ripe banana flavor. The classic.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>1 hr 10 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/classic-banana-bread.html">View Recipe</a>
+            </div>
+          </article>          <article class="recipe-card" data-category="Desserts">
+            <a class="thumb" href="recipes/lemon-bars.html">
+              <img src="assets/images/lemon-bars.jpg" alt="Lemon bars dusted with powdered sugar in a baking dish" width="450" height="600">
+              <span class="thumb-tag">Desserts</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/lemon-bars.html">Lemon Bars</a></h3>
+              <p>Tangy lemon curd over a buttery shortbread crust.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>1 hr</span>
+                <span>Medium</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/lemon-bars.html">View Recipe</a>
+            </div>
+          </article>          <article class="recipe-card" data-category="Appetizers">
+            <a class="thumb" href="recipes/garlic-parmesan-chicken-wings.html">
+              <img src="assets/images/garlic-parmesan-wings.jpg" alt="Golden baked chicken wings tossed in garlic parmesan sauce" width="450" height="600">
+              <span class="thumb-tag">Appetizers</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/garlic-parmesan-chicken-wings.html">Garlic Parmesan Chicken Wings</a></h3>
+              <p>Oven-baked wings tossed in buttery garlic and a shower of parmesan.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>50 min</span>
+                <span>Medium</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/garlic-parmesan-chicken-wings.html">View Recipe</a>
+            </div>
+          </article>          <article class="recipe-card" data-category="Appetizers">
+            <a class="thumb" href="recipes/caprese-skewers.html">
+              <img src="assets/images/caprese-skewers.jpg" alt="Caprese skewers with cherry tomatoes, mozzarella and basil leaves" width="450" height="600">
+              <span class="thumb-tag">Appetizers</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/caprese-skewers.html">Caprese Skewers</a></h3>
+              <p>Cherry tomatoes, mozzarella balls and basil on a stick with balsamic drizzle.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>15 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/caprese-skewers.html">View Recipe</a>
+            </div>
+          </article>          <article class="recipe-card" data-category="Appetizers">
+            <a class="thumb" href="recipes/spinach-artichoke-dip.html">
+              <img src="assets/images/spinach-artichoke-dip.jpg" alt="Creamy spinach artichoke dip served warm with sliced bread" width="450" height="600">
+              <span class="thumb-tag">Appetizers</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/spinach-artichoke-dip.html">Spinach Artichoke Dip</a></h3>
+              <p>Creamy, cheesy baked dip — the party classic.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>30 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/spinach-artichoke-dip.html">View Recipe</a>
+            </div>
+          </article>          <article class="recipe-card" data-category="Appetizers">
+            <a class="thumb" href="recipes/loaded-nachos.html">
+              <img src="assets/images/loaded-nachos.jpg" alt="Loaded nachos with melted cheese, beans and fresh toppings" width="450" height="600">
+              <span class="thumb-tag">Appetizers</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/loaded-nachos.html">Loaded Nachos</a></h3>
+              <p>Chips buried under melted cheese, beans and fresh toppings.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>20 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/loaded-nachos.html">View Recipe</a>
+            </div>
+          </article>          <article class="recipe-card" data-category="Drinks">
+            <a class="thumb" href="recipes/fresh-strawberry-lemonade.html">
+              <img src="assets/images/strawberry-lemonade.jpg" alt="Pitcher of fresh strawberry lemonade with ice and mint" width="450" height="600">
+              <span class="thumb-tag">Drinks</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/fresh-strawberry-lemonade.html">Fresh Strawberry Lemonade</a></h3>
+              <p>Sweet strawberries and tart lemons in a pitcher-perfect summer drink.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>15 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/fresh-strawberry-lemonade.html">View Recipe</a>
+            </div>
+          </article>          <article class="recipe-card" data-category="Drinks">
+            <a class="thumb" href="recipes/mango-iced-green-tea.html">
+              <img src="assets/images/mango-iced-tea.jpg" alt="Tall glass of iced mango green tea with fresh mango pieces" width="450" height="600">
+              <span class="thumb-tag">Drinks</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/mango-iced-green-tea.html">Mango Iced Green Tea</a></h3>
+              <p>Fragrant green tea sweetened with ripe mango, served over ice.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>20 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/mango-iced-green-tea.html">View Recipe</a>
+            </div>
+          </article>          <article class="recipe-card" data-category="Drinks">
+            <a class="thumb" href="recipes/watermelon-mint-cooler.html">
+              <img src="assets/images/watermelon-cooler.jpg" alt="Glass of watermelon mint cooler with fresh mint and lime" width="450" height="600">
+              <span class="thumb-tag">Drinks</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/watermelon-mint-cooler.html">Watermelon Mint Cooler</a></h3>
+              <p>Four-ingredient watermelon drink with lime and fresh mint.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>10 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/watermelon-mint-cooler.html">View Recipe</a>
+            </div>
+          </article>          <article class="recipe-card" data-category="Drinks">
+            <a class="thumb" href="recipes/iced-matcha-latte.html">
+              <img src="assets/images/iced-matcha-latte.jpg" alt="Iced matcha latte with creamy milk and vibrant green matcha" width="450" height="600">
+              <span class="thumb-tag">Drinks</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/iced-matcha-latte.html">Iced Matcha Latte</a></h3>
+              <p>Creamy homemade matcha latte, cafe-style and ready in 10 minutes.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>10 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/iced-matcha-latte.html">View Recipe</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="newsletter">
+          <span class="eyebrow" style="color: rgba(255,255,255,0.85);">Never miss a recipe</span>
+          <h2>Get Delicious Recipes in Your Inbox</h2>
+          <p>Subscribe for new recipes, cooking inspiration, and tasty ideas.</p>
+          <form class="newsletter-form" action="#" method="post" novalidate>
+            <label for="newsletter-email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">Email address</label>
+            <input type="email" id="newsletter-email" name="email" placeholder="Your email address" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+          <p class="form-success" role="status"></p>
+          <p class="form-note">No spam, ever. Unsubscribe anytime.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">
+            <span class="logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 3v7a2 2 0 0 0 2 2h0a2 2 0 0 0 2-2V3"/><path d="M8 3v7a2 2 0 0 1-4 0V3"/><path d="M12 3v18"/><path d="M17 3a5 5 0 0 0 0 9h2v9"/>
+              </svg>
+            </span>
+            Simply Tasty
+          </a>
+          <p>Delicious Recipes, Made Simple. Easy, tasty recipes for every day.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="recipes.html">Recipes</a></li>
+            <li><a href="recipes.html#categories">Categories</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="categories/breakfast.html">Breakfast</a></li>
+            <li><a href="categories/lunch.html">Lunch</a></li>
+            <li><a href="categories/dinner.html">Dinner</a></li>
+            <li><a href="categories/desserts.html">Desserts</a></li>
+            <li><a href="categories/appetizers.html">Appetizers</a></li>
+            <li><a href="categories/drinks.html">Drinks</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal &amp; Social</h4>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Use</a></li>
+          </ul>
+          <div class="social-links" style="margin-top: 16px;">
+            <a href="#" aria-label="Follow Simply Tasty on Pinterest">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.64 7.86 6.36 9.31-.09-.79-.17-2.01.03-2.87.18-.78 1.18-5.02 1.18-5.02s-.3-.6-.3-1.49c0-1.39.81-2.43 1.81-2.43.86 0 1.27.64 1.27 1.41 0 .86-.55 2.15-.83 3.34-.24 1 .5 1.81 1.48 1.81 1.78 0 3.14-1.87 3.14-4.58 0-2.39-1.72-4.07-4.18-4.07-2.85 0-4.52 2.14-4.52 4.35 0 .86.33 1.78.74 2.29.08.1.09.19.07.29-.08.31-.25 1-.28 1.14-.04.19-.15.23-.34.14-1.25-.58-2.03-2.41-2.03-3.88 0-3.16 2.29-6.06 6.62-6.06 3.47 0 6.17 2.47 6.17 5.78 0 3.45-2.18 6.23-5.2 6.23-1.02 0-1.97-.53-2.3-1.15l-.62 2.38c-.23.87-.84 1.96-1.25 2.63.94.29 1.94.45 2.98.45 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+            </a>
+            <a href="#" aria-label="Follow Simply Tasty on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Simply Tasty. All rights reserved.</span>
+        <span>Made with love in the kitchen</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

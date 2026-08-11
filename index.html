@@ -1,0 +1,405 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simply Tasty — Delicious Recipes, Made Simple</title>
+  <meta name="description" content="Discover easy and delicious recipes for every occasion. From quick everyday meals to sweet treats, find something tasty to make today at Simply Tasty.">
+  <link rel="canonical" href="https://www.simplytasty.example/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Simply Tasty">
+  <meta property="og:title" content="Simply Tasty — Delicious Recipes, Made Simple">
+  <meta property="og:description" content="Discover easy and delicious recipes for every occasion. From quick everyday meals to sweet treats, find something tasty to make today.">
+  <meta property="og:url" content="https://www.simplytasty.example/">
+  <meta property="og:image" content="https://www.simplytasty.example/assets/images/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Simply Tasty — Delicious Recipes, Made Simple">
+  <meta name="twitter:description" content="Easy, delicious recipes for every occasion.">
+  <meta name="twitter:image" content="https://www.simplytasty.example/assets/images/hero.jpg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23c85d36'/%3E%3Ctext x='32' y='42' font-size='30' text-anchor='middle'%3E%E2%9C%96%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,700;0,6..12,800;1,6..12,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Simply Tasty",
+    "url": "https://www.simplytasty.example/",
+    "description": "Delicious Recipes, Made Simple",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Simply Tasty"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Simply Tasty home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 3v7a2 2 0 0 0 2 2h0a2 2 0 0 0 2-2V3"/><path d="M8 3v7a2 2 0 0 1-4 0V3"/><path d="M12 3v18"/><path d="M17 3a5 5 0 0 0 0 9h2v9"/>
+          </svg>
+        </span>
+        Simply Tasty
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="recipes.html">Recipes</a></li>
+          <li><a href="recipes.html#categories">Categories</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <span class="eyebrow">Welcome to Simply Tasty</span>
+          <h1>Delicious Recipes, Made Simple</h1>
+          <p>Discover easy and delicious recipes for every occasion. From quick everyday meals to sweet treats, find something tasty to make today.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="recipes.html">Explore Recipes
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="hero-img">
+          <img src="assets/images/hero.jpg" alt="A warm and appetizing spread of homemade food on a wooden table" width="600" height="705">
+          <div class="hero-badge" aria-hidden="true">
+            <span class="emoji">👨‍🍳</span>
+            <span>Easy recipes for<br>every day</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Categories -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Browse by craving</span>
+          <h2>Popular Categories</h2>
+          <p>From morning favorites to sweet endings, pick a category and get cooking.</p>
+        </div>
+        <div class="cat-grid">
+          <a class="cat-card" href="categories/breakfast.html">
+            <img src="assets/images/cat-breakfast.jpg" alt="Stack of fluffy breakfast pancakes" width="300" height="300">
+            <div class="cat-card-body"><h3>Breakfast</h3><span class="count">4 recipes</span></div>
+          </a>
+          <a class="cat-card" href="categories/lunch.html">
+            <img src="assets/images/cat-lunch.jpg" alt="Fresh and colorful lunch salad bowl" width="300" height="300">
+            <div class="cat-card-body"><h3>Lunch</h3><span class="count">4 recipes</span></div>
+          </a>
+          <a class="cat-card" href="categories/dinner.html">
+            <img src="assets/images/cat-dinner.jpg" alt="Warm bowl of pasta for dinner" width="300" height="300">
+            <div class="cat-card-body"><h3>Dinner</h3><span class="count">4 recipes</span></div>
+          </a>
+          <a class="cat-card" href="categories/desserts.html">
+            <img src="assets/images/cat-desserts.jpg" alt="Sliced layer cake with strawberries" width="300" height="300">
+            <div class="cat-card-body"><h3>Desserts</h3><span class="count">4 recipes</span></div>
+          </a>
+          <a class="cat-card" href="categories/appetizers.html">
+            <img src="assets/images/cat-appetizers.jpg" alt="Cheese board appetizer platter" width="300" height="300">
+            <div class="cat-card-body"><h3>Appetizers</h3><span class="count">4 recipes</span></div>
+          </a>
+          <a class="cat-card" href="categories/drinks.html">
+            <img src="assets/images/cat-drinks.jpg" alt="Refreshing colorful fruit drink with ice" width="300" height="300">
+            <div class="cat-card-body"><h3>Drinks</h3><span class="count">4 recipes</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Recipes -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Reader favorites</span>
+          <h2>Featured Recipes</h2>
+          <p>Four easy recipes our visitors cook again and again.</p>
+        </div>
+        <div class="recipe-grid">
+          <article class="recipe-card">
+            <a class="thumb" href="recipes/lemon-herb-baked-salmon.html">
+              <img src="assets/images/baked-salmon.jpg" alt="Lemon herb baked salmon fillet on a serving plate" width="450" height="600">
+              <span class="thumb-tag">Dinner</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/lemon-herb-baked-salmon.html">Lemon Herb Baked Salmon</a></h3>
+              <p>Juicy salmon fillets baked with lemon, garlic and fresh herbs. Ready in under 30 minutes.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>25 min</span>
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 19h16M6 19V9l6-5 6 5v10M10 19v-5h4v5"/></svg>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/lemon-herb-baked-salmon.html">View Recipe</a>
+            </div>
+          </article>
+
+          <article class="recipe-card">
+            <a class="thumb" href="recipes/fluffy-buttermilk-pancakes.html">
+              <img src="assets/images/pancakes.jpg" alt="Tall stack of fluffy buttermilk pancakes drizzled with maple syrup" width="450" height="600">
+              <span class="thumb-tag">Breakfast</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/fluffy-buttermilk-pancakes.html">Fluffy Buttermilk Pancakes</a></h3>
+              <p>Soft, cloud-like pancakes with golden edges. The perfect weekend breakfast.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>25 min</span>
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 19h16M6 19V9l6-5 6 5v10M10 19v-5h4v5"/></svg>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/fluffy-buttermilk-pancakes.html">View Recipe</a>
+            </div>
+          </article>
+
+          <article class="recipe-card">
+            <a class="thumb" href="recipes/classic-chocolate-chip-cookies.html">
+              <img src="assets/images/chocolate-cookies.jpg" alt="Golden chocolate chip cookies stacked on a cooling rack" width="450" height="600">
+              <span class="thumb-tag">Desserts</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/classic-chocolate-chip-cookies.html">Classic Chocolate Chip Cookies</a></h3>
+              <p>Crisp edges, soft centers and melty chocolate in every bite.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>35 min</span>
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 19h16M6 19V9l6-5 6 5v10M10 19v-5h4v5"/></svg>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/classic-chocolate-chip-cookies.html">View Recipe</a>
+            </div>
+          </article>
+
+          <article class="recipe-card">
+            <a class="thumb" href="recipes/one-pot-chicken-stir-fry.html">
+              <img src="assets/images/chicken-stirfry.jpg" alt="One-pot chicken stir fry with vegetables over steamed rice" width="450" height="600">
+              <span class="thumb-tag">Dinner</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/one-pot-chicken-stir-fry.html">One-Pot Chicken Stir Fry</a></h3>
+              <p>A speedy, flavorful chicken and vegetable stir fry made in a single pan.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>30 min</span>
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 19h16M6 19V9l6-5 6 5v10M10 19v-5h4v5"/></svg>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/one-pot-chicken-stir-fry.html">View Recipe</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest Recipes -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Fresh from the kitchen</span>
+          <h2>Latest Recipes</h2>
+          <p>New ideas to keep your meals exciting all week long.</p>
+        </div>
+        <div class="recipe-grid">
+          <article class="recipe-card">
+            <a class="thumb" href="recipes/banana-oat-pancakes.html">
+              <img src="assets/images/banana-oat-pancakes.jpg" alt="Fluffy banana oat pancakes stacked with banana slices and syrup" width="450" height="600">
+              <span class="thumb-tag">Breakfast</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/banana-oat-pancakes.html">Banana Oat Pancakes</a></h3>
+              <p>Blender pancakes with ripe bananas and oats â€” naturally sweet and fluffy.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>25 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/banana-oat-pancakes.html">View Recipe</a>
+            </div>
+          </article>
+
+          <article class="recipe-card">
+            <a class="thumb" href="recipes/quinoa-veggie-bowl.html">
+              <img src="assets/images/quinoa-veggie-bowl.jpg" alt="Colorful quinoa bowl with roasted vegetables and creamy dressing" width="450" height="600">
+              <span class="thumb-tag">Lunch</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/quinoa-veggie-bowl.html">Quinoa Veggie Bowl</a></h3>
+              <p>Fluffy quinoa, roasted veggies and a creamy lemon tahini dressing.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>30 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/quinoa-veggie-bowl.html">View Recipe</a>
+            </div>
+          </article>
+
+          <article class="recipe-card">
+            <a class="thumb" href="recipes/creamy-tuscan-chicken.html">
+              <img src="assets/images/creamy-tuscan-chicken.jpg" alt="Creamy Tuscan chicken with spinach and sun-dried tomatoes in a rich sauce" width="450" height="600">
+              <span class="thumb-tag">Dinner</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/creamy-tuscan-chicken.html">Creamy Tuscan Chicken</a></h3>
+              <p>Golden chicken in a creamy garlic sauce with spinach and sun-dried tomatoes.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>35 min</span>
+                <span>Medium</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/creamy-tuscan-chicken.html">View Recipe</a>
+            </div>
+          </article>
+
+          <article class="recipe-card">
+            <a class="thumb" href="recipes/lemon-bars.html">
+              <img src="assets/images/lemon-bars.jpg" alt="Lemon bars dusted with powdered sugar in a baking dish" width="450" height="600">
+              <span class="thumb-tag">Desserts</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/lemon-bars.html">Lemon Bars</a></h3>
+              <p>Tangy lemon curd over a buttery shortbread crust.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>1 hr</span>
+                <span>Medium</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/lemon-bars.html">View Recipe</a>
+            </div>
+          </article>
+
+          <article class="recipe-card">
+            <a class="thumb" href="recipes/loaded-nachos.html">
+              <img src="assets/images/loaded-nachos.jpg" alt="Loaded nachos with melted cheese, beans and fresh toppings" width="450" height="600">
+              <span class="thumb-tag">Appetizers</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/loaded-nachos.html">Loaded Nachos</a></h3>
+              <p>Chips buried under melted cheese, beans and fresh toppings.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>20 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/loaded-nachos.html">View Recipe</a>
+            </div>
+          </article>
+
+          <article class="recipe-card">
+            <a class="thumb" href="recipes/iced-matcha-latte.html">
+              <img src="assets/images/iced-matcha-latte.jpg" alt="Iced matcha latte with creamy milk and vibrant green matcha" width="450" height="600">
+              <span class="thumb-tag">Drinks</span>
+            </a>
+            <div class="recipe-card-body">
+              <h3><a href="recipes/iced-matcha-latte.html">Iced Matcha Latte</a></h3>
+              <p>Creamy homemade matcha latte, cafe-style and ready in 10 minutes.</p>
+              <div class="recipe-meta">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>10 min</span>
+                <span>Easy</span>
+              </div>
+              <a class="btn btn-ghost card-btn" href="recipes/iced-matcha-latte.html">View Recipe</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- About -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container about-inner">
+        <div class="about-img">
+          <img src="assets/images/about.jpg" alt="Home cook preparing a fresh meal in a bright kitchen" width="600" height="660">
+        </div>
+        <div class="about-text">
+          <span class="eyebrow">About us</span>
+          <h2>Welcome to Simply Tasty</h2>
+          <p>Simply Tasty is a place for easy, delicious recipes that anyone can make at home. From quick weekday meals to comforting desserts, we share simple recipes made to bring more flavor to your everyday cooking.</p>
+          <p>Every recipe is tested, clearly written and made with everyday ingredients — so you can cook with confidence, whatever your skill level.</p>
+          <a class="btn btn-outline" href="about.html">More About Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="newsletter">
+          <span class="eyebrow" style="color: rgba(255,255,255,0.85);">Never miss a recipe</span>
+          <h2>Get Delicious Recipes in Your Inbox</h2>
+          <p>Subscribe for new recipes, cooking inspiration, and tasty ideas.</p>
+          <form class="newsletter-form" action="#" method="post" novalidate>
+            <label for="newsletter-email" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">Email address</label>
+            <input type="email" id="newsletter-email" name="email" placeholder="Your email address" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+          <p class="form-success" role="status"></p>
+          <p class="form-note">No spam, ever. Unsubscribe anytime.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">
+            <span class="logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 3v7a2 2 0 0 0 2 2h0a2 2 0 0 0 2-2V3"/><path d="M8 3v7a2 2 0 0 1-4 0V3"/><path d="M12 3v18"/><path d="M17 3a5 5 0 0 0 0 9h2v9"/>
+              </svg>
+            </span>
+            Simply Tasty
+          </a>
+          <p>Delicious Recipes, Made Simple. Easy, tasty recipes for every day.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="recipes.html">Recipes</a></li>
+            <li><a href="recipes.html#categories">Categories</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="categories/breakfast.html">Breakfast</a></li>
+            <li><a href="categories/lunch.html">Lunch</a></li>
+            <li><a href="categories/dinner.html">Dinner</a></li>
+            <li><a href="categories/desserts.html">Desserts</a></li>
+            <li><a href="categories/appetizers.html">Appetizers</a></li>
+            <li><a href="categories/drinks.html">Drinks</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal &amp; Social</h4>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Use</a></li>
+          </ul>
+          <div class="social-links" style="margin-top: 16px;">
+            <a href="#" aria-label="Follow Simply Tasty on Pinterest">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.64 7.86 6.36 9.31-.09-.79-.17-2.01.03-2.87.18-.78 1.18-5.02 1.18-5.02s-.3-.6-.3-1.49c0-1.39.81-2.43 1.81-2.43.86 0 1.27.64 1.27 1.41 0 .86-.55 2.15-.83 3.34-.24 1 .5 1.81 1.48 1.81 1.78 0 3.14-1.87 3.14-4.58 0-2.39-1.72-4.07-4.18-4.07-2.85 0-4.52 2.14-4.52 4.35 0 .86.33 1.78.74 2.29.08.1.09.19.07.29-.08.31-.25 1-.28 1.14-.04.19-.15.23-.34.14-1.25-.58-2.03-2.41-2.03-3.88 0-3.16 2.29-6.06 6.62-6.06 3.47 0 6.17 2.47 6.17 5.78 0 3.45-2.18 6.23-5.2 6.23-1.02 0-1.97-.53-2.3-1.15l-.62 2.38c-.23.87-.84 1.96-1.25 2.63.94.29 1.94.45 2.98.45 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+            </a>
+            <a href="#" aria-label="Follow Simply Tasty on Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> Simply Tasty. All rights reserved.</span>
+        <span>Made with love in the kitchen</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
