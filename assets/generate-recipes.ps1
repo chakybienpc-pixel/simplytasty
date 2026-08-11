@@ -91,9 +91,9 @@ $recipes = @(
   @{
     file = 'fluffy-buttermilk-pancakes.html'
     catFile = 'breakfast'
-    metaDesc = 'Learn how to make the fluffiest buttermilk pancakes with this simple recipe. Golden edges, soft centers and maple syrup â€” ready in 25 minutes.'
+    metaDesc = 'Learn how to make the fluffiest buttermilk pancakes with this simple recipe. Golden edges, soft centers and maple syrup — ready in 25 minutes.'
     keywords = 'buttermilk pancakes, fluffy pancakes, easy breakfast'
-    intro = 'Soft, cloud-like buttermilk pancakes with golden edges and a tender crumb. This simple recipe uses everyday ingredients and comes together in about 25 minutes â€” perfect for a lazy weekend breakfast.'
+    intro = 'Soft, cloud-like buttermilk pancakes with golden edges and a tender crumb. This simple recipe uses everyday ingredients and comes together in about 25 minutes — perfect for a lazy weekend breakfast.'
     prep = '10 minutes'; cook = '15 minutes'; total = '25 minutes'; servings = '4 servings'
     ingredients = @(
       '2 cups (250 g) all-purpose flour'
@@ -110,7 +110,7 @@ $recipes = @(
     instructions = @(
       'In a large bowl, whisk together the flour, sugar, baking powder, baking soda and salt.'
       'In a separate bowl, whisk the buttermilk, eggs, melted butter and vanilla extract until combined.'
-      'Pour the wet ingredients into the dry ingredients and stir gently with a spatula until just combined. A few small lumps are fine â€” do not overmix.'
+      'Pour the wet ingredients into the dry ingredients and stir gently with a spatula until just combined. A few small lumps are fine — do not overmix.'
       'Let the batter rest for 5 minutes while you heat a large nonstick skillet over medium heat.'
       'Lightly butter the skillet. Pour 1/4 cup of batter per pancake. Cook until bubbles form on the surface and the edges look set, about 2 to 3 minutes, then flip and cook 1 to 2 minutes more until golden.'
       'Keep pancakes warm in a low oven while cooking the rest. Serve stacked with butter and maple syrup.'
@@ -118,7 +118,7 @@ $recipes = @(
     notes = @(
       'No buttermilk? Add 2 tablespoons of lemon juice or white vinegar to 2 cups of milk, stir, and let it sit for 5 minutes.'
       'For extra-fluffy pancakes, separate the eggs and fold the beaten whites into the batter last.'
-      'Leftover pancakes freeze well for up to 2 months â€” reheat in a toaster or skillet.'
+      'Leftover pancakes freeze well for up to 2 months — reheat in a toaster or skillet.'
     )
     related = @('veggie-breakfast-burritos.html','no-bake-strawberry-cheesecake.html','fresh-strawberry-lemonade.html')
   }
@@ -195,7 +195,7 @@ $recipes = @(
     catFile = 'lunch'
     metaDesc = 'Creamy tomato basil soup with buttery grilled cheese sandwiches. A comforting classic that is easy to make in 40 minutes.'
     keywords = 'tomato soup, grilled cheese, comfort food, easy lunch'
-    intro = 'Silky tomato basil soup with a golden, buttery grilled cheese â€” a comforting duo that never gets old. This version comes together in one pot in about 40 minutes.'
+    intro = 'Silky tomato basil soup with a golden, buttery grilled cheese — a comforting duo that never gets old. This version comes together in one pot in about 40 minutes.'
     prep = '10 minutes'; cook = '30 minutes'; total = '40 minutes'; servings = '4 servings'
     ingredients = @(
       '2 tablespoons olive oil'
@@ -222,7 +222,7 @@ $recipes = @(
     )
     notes = @(
       'Use coconut cream instead of heavy cream for a dairy-free version.'
-      'The soup freezes well for up to 3 months â€” leave out the cream and stir it in when reheating.'
+      'The soup freezes well for up to 3 months — leave out the cream and stir it in when reheating.'
       'Add a pinch of red pepper flakes for gentle heat.'
     )
     related = @('grilled-chicken-caesar-salad.html','lemon-herb-baked-salmon.html','classic-chocolate-chip-cookies.html')
@@ -254,9 +254,9 @@ $recipes = @(
       'Rest for 3 minutes, garnish with fresh parsley and serve with rice, roasted vegetables or a green salad.'
     )
     notes = @(
-      'Check doneness at the 12-minute mark â€” ovens vary, and you want the center just cooked.'
+      'Check doneness at the 12-minute mark — ovens vary, and you want the center just cooked.'
       'Double the herbs if using fresh thyme and oregano.'
-      'Try the same marinade on chicken thighs or shrimp â€” adjust the cooking time.'
+      'Try the same marinade on chicken thighs or shrimp — adjust the cooking time.'
     )
     related = @('one-pot-chicken-stir-fry.html','tomato-basil-soup-grilled-cheese.html','grilled-chicken-caesar-salad.html')
   }
@@ -297,7 +297,7 @@ $recipes = @(
     notes = @(
       'Swap in any vegetables you have: snap peas, mushrooms, baby corn or bok choy all work.'
       'Add a pinch of chili flakes or a spoonful of sriracha for heat.'
-      'Chicken thighs stay juicier than breasts â€” slice them thin and cook slightly longer.'
+      'Chicken thighs stay juicier than breasts — slice them thin and cook slightly longer.'
     )
     related = @('lemon-herb-baked-salmon.html','grilled-chicken-caesar-salad.html','tomato-basil-soup-grilled-cheese.html')
   }
@@ -330,7 +330,7 @@ $recipes = @(
     )
     notes = @(
       'For thicker cookies, chill the dough for 30 minutes before baking.'
-      'Freeze scooped dough balls on a tray, then store in a bag â€” bake from frozen, adding 2 minutes.'
+      'Freeze scooped dough balls on a tray, then store in a bag — bake from frozen, adding 2 minutes.'
       'Pull the cookies out when the centers are slightly underdone for the chewiest result.'
     )
     related = @('no-bake-strawberry-cheesecake.html','fresh-strawberry-lemonade.html','fluffy-buttermilk-pancakes.html')
@@ -338,9 +338,9 @@ $recipes = @(
   @{
     file = 'no-bake-strawberry-cheesecake.html'
     catFile = 'desserts'
-    metaDesc = 'Creamy no-bake strawberry cheesecake with a buttery graham crust. No oven needed â€” just mix, chill and enjoy.'
+    metaDesc = 'Creamy no-bake strawberry cheesecake with a buttery graham crust. No oven needed — just mix, chill and enjoy.'
     keywords = 'no bake cheesecake, strawberry cheesecake, easy dessert'
-    intro = 'This no-bake strawberry cheesecake is luxuriously creamy with a buttery graham cracker crust. No oven required â€” just a little mixing and a few hours of chill time.'
+    intro = 'This no-bake strawberry cheesecake is luxuriously creamy with a buttery graham cracker crust. No oven required — just a little mixing and a few hours of chill time.'
     prep = '30 minutes'; cook = '0 minutes'; total = '4 hours 30 minutes'; servings = '8 servings'
     ingredients = @(
       '1 1/2 cups graham cracker crumbs'
@@ -362,7 +362,7 @@ $recipes = @(
       'Shortly before serving, warm the jam with the water in a small saucepan until loose. Toss with the sliced strawberries and spoon over the cheesecake.'
     )
     notes = @(
-      'Swap the strawberries for raspberries, mango or peaches â€” any soft fruit works.'
+      'Swap the strawberries for raspberries, mango or peaches — any soft fruit works.'
       'An overnight chill gives the cleanest slices.'
       'Dip a knife in hot water and wipe it between cuts for perfect slices.'
     )
@@ -396,7 +396,7 @@ $recipes = @(
       'Toss the hot wings in the garlic butter, then sprinkle with the parmesan, parsley and red pepper flakes. Serve immediately.'
     )
     notes = @(
-      'Baking powder (not soda) is the secret to crisp oven wings â€” it dries out the skin.'
+      'Baking powder (not soda) is the secret to crisp oven wings — it dries out the skin.'
       'For extra crunch, broil the wings for 2 minutes after baking, watching closely.'
       'Keep wings warm in a 200Â°F oven for up to 30 minutes before serving.'
     )
@@ -407,7 +407,7 @@ $recipes = @(
     catFile = 'appetizers'
     metaDesc = 'Bright caprese skewers with cherry tomatoes, mozzarella and basil. The easiest 15-minute party appetizer.'
     keywords = 'caprese skewers, party appetizer, no cook recipe'
-    intro = 'Skewered cherry tomatoes, creamy mozzarella and fresh basil dressed with olive oil and balsamic glaze. The quickest, prettiest appetizer you can make â€” done in 15 minutes.'
+    intro = 'Skewered cherry tomatoes, creamy mozzarella and fresh basil dressed with olive oil and balsamic glaze. The quickest, prettiest appetizer you can make — done in 15 minutes.'
     prep = '15 minutes'; cook = '0 minutes'; total = '15 minutes'; servings = '12 skewers'
     ingredients = @(
       '12 cherry tomatoes'
@@ -428,7 +428,7 @@ $recipes = @(
     )
     notes = @(
       'Use a thick balsamic glaze or reduce 1/2 cup of balsamic vinegar over medium heat until syrupy.'
-      'You can prep the skewers a few hours ahead â€” add the glaze and seasonings just before serving.'
+      'You can prep the skewers a few hours ahead — add the glaze and seasonings just before serving.'
       'Try pear tomatoes or halved heirlooms for variety.'
     )
     related = @('garlic-parmesan-chicken-wings.html','grilled-chicken-caesar-salad.html','no-bake-strawberry-cheesecake.html')
@@ -436,7 +436,7 @@ $recipes = @(
   @{
     file = 'fresh-strawberry-lemonade.html'
     catFile = 'drinks'
-    metaDesc = 'Refreshing fresh strawberry lemonade with real fruit. Sweet, tart and ready in 15 minutes â€” perfect for summer.'
+    metaDesc = 'Refreshing fresh strawberry lemonade with real fruit. Sweet, tart and ready in 15 minutes — perfect for summer.'
     keywords = 'strawberry lemonade, homemade lemonade, summer drink'
     intro = 'Made with fresh strawberries and real lemons, this lemonade is the perfect balance of sweet and tart. It comes together in just 15 minutes and disappears fast on hot days.'
     prep = '10 minutes'; cook = '5 minutes'; total = '15 minutes'; servings = '6 servings (about 6 cups)'
@@ -458,7 +458,7 @@ $recipes = @(
     notes = @(
       'Use honey instead of sugar: dissolve 1/2 cup of honey in the warm water.'
       'Swap the last cup of water for sparkling water to serve it fizzy.'
-      'Keeps in the fridge for up to 3 days â€” stir before serving.'
+      'Keeps in the fridge for up to 3 days — stir before serving.'
     )
     related = @('mango-iced-green-tea.html','fluffy-buttermilk-pancakes.html','caprese-skewers.html')
   }
@@ -1016,7 +1016,7 @@ $template = @'
           <span class="thumb-tag" style="position: static; background: var(--accent-soft); color: var(--accent-dark);">%%DIFFICULTY%%</span>
         </div>
         <h1>%%RECIPE_TITLE%%</h1>
-        <div class="rating-row" aria-label="Recipe rating placeholder â€” replace with real ratings when available">
+        <div class="rating-row" aria-label="Recipe rating placeholder — replace with real ratings when available">
           <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
         </div>
         <p class="recipe-intro">%%INTRO%%</p>

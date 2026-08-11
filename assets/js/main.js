@@ -32,10 +32,30 @@
       var email = newsletter.querySelector('input[type="email"]');
       var note = newsletter.parentElement.querySelector('.form-success');
       if (email && email.value.trim()) {
-        newsletter.style.display = 'none';
-        if (note) {
+        var endpoint = 'https://formspree.io/f/YOUR_FORM_ID';
+        if (endpoint.indexOf('YOUR_FORM_ID') === -1) {
           note.style.display = 'block';
-          note.textContent = 'Thank you for subscribing to Simply Tasty! Check your inbox for delicious recipes.';
+          note.textContent = 'Sending...';
+          fetch(endpoint, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify({ email: email.value.trim(), _subject: 'New Simply Tasty subscriber' })
+          }).then(function (res) {
+            if (res.ok) {
+              newsletter.style.display = 'none';
+              note.textContent = 'Thank you for subscribing to Simply Tasty! Check your inbox for delicious recipes.';
+            } else {
+              note.textContent = 'Something went wrong. Please try again.';
+            }
+          }).catch(function () {
+            note.textContent = 'Network error. Please try again.';
+          });
+        } else {
+          newsletter.style.display = 'none';
+          if (note) {
+            note.style.display = 'block';
+            note.textContent = 'Thank you for subscribing to Simply Tasty! Check your inbox for delicious recipes.';
+          }
         }
       }
     });
@@ -46,11 +66,32 @@
     contact.addEventListener('submit', function (e) {
       e.preventDefault();
       var note = contact.querySelector('.form-success');
-      if (note) {
+      var fields = contact.querySelectorAll('input, textarea');
+      var endpoint = 'https://formspree.io/f/YOUR_FORM_ID';
+      if (endpoint.indexOf('YOUR_FORM_ID') === -1) {
+        note.style.display = 'block';
+        note.textContent = 'Sending...';
+        var payload = {};
+        fields.forEach(function (f) { if (f.value) payload[f.name || f.type] = f.value; });
+        fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(payload)
+        }).then(function (res) {
+          if (res.ok) {
+            note.textContent = 'Thanks for your message! We will get back to you soon.';
+            fields.forEach(function (f) { f.value = ''; });
+          } else {
+            note.textContent = 'Something went wrong. Please try again.';
+          }
+        }).catch(function () {
+          note.textContent = 'Network error. Please try again.';
+        });
+      } else {
         note.style.display = 'block';
         note.textContent = 'Thanks for your message! We will get back to you soon.';
+        fields.forEach(function (f) { f.value = ''; });
       }
-      contact.querySelectorAll('input, textarea').forEach(function (f) { f.value = ''; });
     });
   }
 

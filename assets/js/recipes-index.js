@@ -1,0 +1,27 @@
+/* Search index for Simply Tasty — generated, keep in sync with the recipes. */
+window.RECIPES_INDEX = [
+  { t: "Fluffy Buttermilk Pancakes", u: "recipes/fluffy-buttermilk-pancakes.html", c: "Breakfast", i: "assets/images/pancakes.jpg", m: "25 min" },
+  { t: "Veggie Breakfast Burritos", u: "recipes/veggie-breakfast-burritos.html", c: "Breakfast", i: "assets/images/breakfast-burritos.jpg", m: "25 min" },
+  { t: "Banana Oat Pancakes", u: "recipes/banana-oat-pancakes.html", c: "Breakfast", i: "assets/images/banana-oat-pancakes.jpg", m: "25 min" },
+  { t: "Greek Yogurt Berry Parfait", u: "recipes/berry-yogurt-parfait.html", c: "Breakfast", i: "assets/images/berry-yogurt-parfait.jpg", m: "10 min" },
+  { t: "Grilled Chicken Caesar Salad", u: "recipes/grilled-chicken-caesar-salad.html", c: "Lunch", i: "assets/images/caesar-salad.jpg", m: "27 min" },
+  { t: "Tomato Basil Soup & Grilled Cheese", u: "recipes/tomato-basil-soup-grilled-cheese.html", c: "Lunch", i: "assets/images/tomato-soup.jpg", m: "40 min" },
+  { t: "Quinoa Veggie Bowl", u: "recipes/quinoa-veggie-bowl.html", c: "Lunch", i: "assets/images/quinoa-veggie-bowl.jpg", m: "30 min" },
+  { t: "Turkey Avocado Wrap", u: "recipes/turkey-avocado-wrap.html", c: "Lunch", i: "assets/images/turkey-avocado-wrap.jpg", m: "15 min" },
+  { t: "Lemon Herb Baked Salmon", u: "recipes/lemon-herb-baked-salmon.html", c: "Dinner", i: "assets/images/baked-salmon.jpg", m: "25 min" },
+  { t: "One-Pot Chicken Stir Fry", u: "recipes/one-pot-chicken-stir-fry.html", c: "Dinner", i: "assets/images/chicken-stirfry.jpg", m: "30 min" },
+  { t: "Creamy Tuscan Chicken", u: "recipes/creamy-tuscan-chicken.html", c: "Dinner", i: "assets/images/creamy-tuscan-chicken.jpg", m: "35 min" },
+  { t: "Vegetable Fried Rice", u: "recipes/vegetable-fried-rice.html", c: "Dinner", i: "assets/images/vegetable-fried-rice.jpg", m: "25 min" },
+  { t: "Classic Chocolate Chip Cookies", u: "recipes/classic-chocolate-chip-cookies.html", c: "Desserts", i: "assets/images/chocolate-cookies.jpg", m: "35 min" },
+  { t: "No-Bake Strawberry Cheesecake", u: "recipes/no-bake-strawberry-cheesecake.html", c: "Desserts", i: "assets/images/no-bake-cheesecake.jpg", m: "30 min + chill" },
+  { t: "Classic Banana Bread", u: "recipes/classic-banana-bread.html", c: "Desserts", i: "assets/images/banana-bread.jpg", m: "1 hr 10 min" },
+  { t: "Lemon Bars", u: "recipes/lemon-bars.html", c: "Desserts", i: "assets/images/lemon-bars.jpg", m: "1 hr" },
+  { t: "Garlic Parmesan Chicken Wings", u: "recipes/garlic-parmesan-chicken-wings.html", c: "Appetizers", i: "assets/images/garlic-parmesan-wings.jpg", m: "50 min" },
+  { t: "Caprese Skewers", u: "recipes/caprese-skewers.html", c: "Appetizers", i: "assets/images/caprese-skewers.jpg", m: "15 min" },
+  { t: "Spinach Artichoke Dip", u: "recipes/spinach-artichoke-dip.html", c: "Appetizers", i: "assets/images/spinach-artichoke-dip.jpg", m: "30 min" },
+  { t: "Loaded Nachos", u: "recipes/loaded-nachos.html", c: "Appetizers", i: "assets/images/loaded-nachos.jpg", m: "20 min" },
+  { t: "Fresh Strawberry Lemonade", u: "recipes/fresh-strawberry-lemonade.html", c: "Drinks", i: "assets/images/strawberry-lemonade.jpg", m: "15 min" },
+  { t: "Mango Iced Green Tea", u: "recipes/mango-iced-green-tea.html", c: "Drinks", i: "assets/images/mango-iced-tea.jpg", m: "20 min" },
+  { t: "Watermelon Mint Cooler", u: "recipes/watermelon-mint-cooler.html", c: "Drinks", i: "assets/images/watermelon-cooler.jpg", m: "10 min" },
+  { t: "Iced Matcha Latte", u: "recipes/iced-matcha-latte.html", c: "Drinks", i: "assets/images/iced-matcha-latte.jpg", m: "10 min" }
+];
